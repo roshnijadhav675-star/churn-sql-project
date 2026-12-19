@@ -1,0 +1,5 @@
+age_group,household,customers,churn_rate_pct
+Senior,"Single, no dependents",561,49.2
+Senior,Has partner/dependents,581,34.42
+Non-senior,"Single, no dependents",2719,31.15
+Non-senior,Has partner/dependents,3182,17.16

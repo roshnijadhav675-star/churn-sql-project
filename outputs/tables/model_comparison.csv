@@ -1,0 +1,5 @@
+model,cv_roc_auc_mean,cv_roc_auc_std,test_roc_auc,test_pr_auc
+Baseline (no skill),0.5,0.0,0.5,0.2654
+Logistic Regression,0.8497,0.0034,0.8396,0.6518
+Random Forest,0.8468,0.004,0.8328,0.6387
+Gradient Boosting,0.8458,0.0055,0.8411,0.6409

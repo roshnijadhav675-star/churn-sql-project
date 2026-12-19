@@ -1,0 +1,11 @@
+contract,internet_service,payment_type,customers,churned_customers,churn_rate_pct
+Month-to-month,Fiber optic,manual,1508,891,59.08
+Month-to-month,Fiber optic,autopay,620,271,43.71
+Month-to-month,DSL,manual,841,305,36.27
+One year,Fiber optic,manual,232,58,25.0
+Month-to-month,DSL,autopay,382,89,23.3
+Month-to-month,No,manual,394,80,20.3
+One year,Fiber optic,autopay,307,46,14.98
+Month-to-month,No,autopay,130,19,14.62
+One year,DSL,manual,253,25,9.88
+Two year,Fiber optic,manual,113,10,8.85

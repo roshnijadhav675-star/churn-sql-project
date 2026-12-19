@@ -1,0 +1,7 @@
+internet_service,status,customers,avg_monthly_charge,avg_gap_vs_peers
+DSL,Churned,459,49.08,-9.02
+DSL,Retained,1962,60.21,2.11
+Fiber optic,Churned,1297,88.13,-3.37
+Fiber optic,Retained,1799,93.93,2.43
+No,Churned,113,20.37,-0.71
+No,Retained,1413,21.14,0.06
