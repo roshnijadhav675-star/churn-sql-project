@@ -4,7 +4,7 @@ An end-to-end data science project: **raw CSV → SQL database → data-quality 
 
 SQL does the heavy lifting (cleaning, analysis and feature engineering). Python is used for loading, modelling and charts, which mirrors how analytics teams actually work.
 
-**Author:** Roshni Jadhav · [GitHub](https://github.com/roshnijadhav675-star)
+**Author:** Roshni Balasaheb Jadhav · [GitHub](https://github.com/roshnijadhav675-star)
 
 ---
 
