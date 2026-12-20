@@ -1,5 +1,4 @@
-# Telecom Customer Churn: SQL Analysis + Machine Learning
-
+# Telecom Customer Churn: SQL Analysis
 An end-to-end data science project: **raw CSV → SQL database → data-quality checks → 12 business questions in SQL → feature engineering in SQL → churn prediction model → retention recommendations.**
 
 SQL does the heavy lifting (cleaning, analysis and feature engineering). Python is used for loading, modelling and charts, which mirrors how analytics teams actually work.
